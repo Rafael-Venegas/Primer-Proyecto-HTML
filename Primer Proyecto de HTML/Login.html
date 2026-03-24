@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <header>   
+        <figure>
+        <img src="ConquerblocksLogo.avif" alt="Logo de ConquerBlocks">
+        </figure>
+          <br><br>
+           <nav>
+            <button type="button"><a href="Index.html">Inicio</a></button>
+            <button type="button"><a href="Quienes_somos.html">Quiénes somos</a></button>
+            <button type="button"><a href="Cursos.html">Cursos</a></button>
+            <button type="button"><a href="Blog.html">Blog</a></button>
+            <button type="button"><a href="Registro.html">Registro</a></button>
+            <button type="button"><a href="Login.html">Login</a></button>
+            <button type="button"><a href="Contacto.html">Contacto</a></button>
+        </nav>
+        <br><br>
+    </header>
+    <main>
+        <h2>Iniciar sesión</h2>
+        <form action="procesar_login.php" method="post">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <input type="submit" value="Iniciar sesión">
+        </form>
+    </main>
+    <br><br>
+    <footer>   
+        <p>Copyright © 2026 ConquerBlocks. Todos los derechos reservados.<a href="Aviso_legal.html"> Aviso legal</a></p>
+    </footer>
+</body>
+</html>
